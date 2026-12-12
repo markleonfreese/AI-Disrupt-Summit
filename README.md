@@ -4,3 +4,6 @@ Unofficial local-first attendee PWA, based on [WAMCon Companion](https://github.
 Personal recommendations, notes and plans must remain on-device; do not commit personal exports. Scores are personal relevance, not organiser ratings. Static assets only, no backend or tracking.
 
 Run locally: `python3 -m http.server 8080 --directory public`. Deploy to Cloudflare Workers Static Assets with `npx wrangler deploy` only when approved.
+
+## Bring your own AI
+Copy the agenda prompt, paste into an AI assistant of your choice, answer clarifying questions if needed, then paste or import raw JSON or a Markdown fenced JSON block. Preview and apply with add/replace plan. No notes, check-ins or private preferences are sent in the prompt. Keywords are editorial summaries, separate from event facts. Run logic tests with `node --test tests/*.test.mjs`.

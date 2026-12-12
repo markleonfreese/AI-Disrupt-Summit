@@ -10,7 +10,12 @@
     "venue": "Hexagon near B105 Library",
     "description": "",
     "sourcePage": 1,
-    "optional": true
+    "optional": true,
+    "keywords": [
+      "networking",
+      "coffee",
+      "introductions"
+    ]
   },
   {
     "id": "rego",
@@ -23,7 +28,12 @@
     "venue": "Library Building 105 Level 4",
     "description": "",
     "sourcePage": 2,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "registration",
+      "startup expo",
+      "networking"
+    ]
   },
   {
     "id": "welcome",
@@ -36,7 +46,12 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 2,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "event orientation",
+      "sponsors",
+      "Perth AI"
+    ]
   },
   {
     "id": "slop",
@@ -49,7 +64,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 2,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "AI slop",
+      "generated content",
+      "quality",
+      "evaluation"
+    ]
   },
   {
     "id": "workshop",
@@ -62,7 +83,14 @@
     "venue": "Library Level 4, Rooms 1 & 2",
     "description": "From code completion to a custom harness. Bring a laptop and AI subscription.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "agentic coding",
+      "coding agents",
+      "custom harness",
+      "developer workflows",
+      "hands-on"
+    ]
   },
   {
     "id": "hack",
@@ -75,7 +103,13 @@
     "venue": "Library Level 4",
     "description": "Build time continues until judging at 15:20.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "hackathon",
+      "rapid prototyping",
+      "teamwork",
+      "social impact"
+    ]
   },
   {
     "id": "sorcery",
@@ -88,7 +122,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Physical voice AI demo using sensors and lights.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "voice AI",
+      "sensors",
+      "hardware",
+      "physical computing",
+      "demo"
+    ]
   },
   {
     "id": "wad",
@@ -101,7 +142,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Accelerating application development with AI.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "end-to-end applications",
+      "rapid development",
+      "WADSIH",
+      "business impact"
+    ]
   },
   {
     "id": "breaking",
@@ -114,7 +161,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Testing AI beyond prompt injection.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "AI security",
+      "adversarial testing",
+      "prompt injection",
+      "assurance"
+    ]
   },
   {
     "id": "china",
@@ -127,7 +180,14 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Agents, open source and robotics from GOSIM Shenzhen.",
     "sourcePage": 3,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "open source",
+      "agents",
+      "robotics",
+      "China",
+      "technology ecosystem"
+    ]
   },
   {
     "id": "cloud",
@@ -140,7 +200,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Secure, resilient AI-native cloud design.",
     "sourcePage": 4,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "AI-native cloud",
+      "trust",
+      "resilience",
+      "security",
+      "architecture"
+    ]
   },
   {
     "id": "copyright",
@@ -153,7 +220,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Australian and US copyright debates.",
     "sourcePage": 4,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "copyright",
+      "intellectual property",
+      "Australian law",
+      "AI governance"
+    ]
   },
   {
     "id": "twins",
@@ -166,7 +239,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Ontologies and agents within human-set limits.",
     "sourcePage": 4,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "digital twins",
+      "ontologies",
+      "agents",
+      "human-defined boundaries",
+      "mining"
+    ]
   },
   {
     "id": "superpower",
@@ -179,7 +259,14 @@
     "venue": "Tim Winton LT 213.101",
     "description": "AI ecosystems beyond hardware and models.",
     "sourcePage": 4,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "AI ecosystems",
+      "innovation",
+      "Silicon Valley",
+      "Shenzhen",
+      "strategy"
+    ]
   },
   {
     "id": "lunch",
@@ -192,7 +279,12 @@
     "venue": "Library Building 105 Level 4",
     "description": "",
     "sourcePage": 4,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "networking",
+      "startup expo",
+      "lunch"
+    ]
   },
   {
     "id": "netops",
@@ -205,7 +297,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Agentic diagnosis of network alarms.",
     "sourcePage": 6,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "agentic operations",
+      "network alarms",
+      "root cause",
+      "AWS AgentCore",
+      "incident diagnosis"
+    ]
   },
   {
     "id": "adoption",
@@ -218,7 +317,12 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Organisational adoption and change.",
     "sourcePage": 6,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "change management",
+      "AI adoption",
+      "organisational transformation"
+    ]
   },
   {
     "id": "autonomy",
@@ -231,7 +335,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Feedback loops and limits of autonomous development.",
     "sourcePage": 6,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "autonomous development",
+      "feedback loops",
+      "limits",
+      "agent oversight"
+    ]
   },
   {
     "id": "cognitive",
@@ -244,7 +354,12 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Effects of delegating thinking to AI.",
     "sourcePage": 6,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "cognitive outsourcing",
+      "human judgement",
+      "AI dependency"
+    ]
   },
   {
     "id": "hal",
@@ -257,7 +372,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Controls for production AI.",
     "sourcePage": 7,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "AI security",
+      "production readiness",
+      "controls",
+      "governance",
+      "risk"
+    ]
   },
   {
     "id": "politics",
@@ -270,7 +392,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "AI analysis of WA political discourse.",
     "sourcePage": 7,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "politics",
+      "WA parliament",
+      "fact-checking",
+      "AI"
+    ]
   },
   {
     "id": "science",
@@ -283,7 +411,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "AI in bioinformatics and protein design.",
     "sourcePage": 7,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "protein design",
+      "co-scientist",
+      "bioinformatics",
+      "scientific research"
+    ]
   },
   {
     "id": "car",
@@ -296,7 +430,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Consequences of insufficient agent permissions.",
     "sourcePage": 7,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "agent permissions",
+      "authorisation",
+      "unintended actions",
+      "AI safety"
+    ]
   },
   {
     "id": "tea",
@@ -309,7 +449,12 @@
     "venue": "Tim Winton and Library Level 4",
     "description": "",
     "sourcePage": 7,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "networking",
+      "expo",
+      "break"
+    ]
   },
   {
     "id": "judging",
@@ -322,7 +467,12 @@
     "venue": "Library Level 4",
     "description": "",
     "sourcePage": 9,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "hackathon demos",
+      "evaluation",
+      "prototypes"
+    ]
   },
   {
     "id": "arckit",
@@ -335,7 +485,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Open-source architecture harness from business case to build-or-buy.",
     "sourcePage": 9,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "business architecture",
+      "architecture harness",
+      "open source",
+      "build-or-buy"
+    ]
   },
   {
     "id": "wellbeing",
@@ -348,7 +504,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Interviews with Australian knowledge workers and developers.",
     "sourcePage": 9,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "employee wellbeing",
+      "knowledge workers",
+      "confidence",
+      "job security"
+    ]
   },
   {
     "id": "team",
@@ -361,7 +523,14 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Agent team organisation, costs and guardrails.",
     "sourcePage": 9,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "agent teams",
+      "orchestration",
+      "solo business",
+      "costs",
+      "guardrails"
+    ]
   },
   {
     "id": "consult",
@@ -374,7 +543,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Lean AI-supported consultancy.",
     "sourcePage": 9,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "consulting",
+      "small business",
+      "AI productivity",
+      "operating costs"
+    ]
   },
   {
     "id": "advisor",
@@ -387,7 +562,12 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Security experience to AI advisory.",
     "sourcePage": 10,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "cybersecurity",
+      "AI advisory",
+      "small business"
+    ]
   },
   {
     "id": "democracy",
@@ -400,7 +580,12 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Software creation by non-technical builders.",
     "sourcePage": 10,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "BA-led prototyping",
+      "non-technical creators",
+      "software democratisation"
+    ]
   },
   {
     "id": "safety",
@@ -413,7 +598,12 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Workplace safety applications.",
     "sourcePage": 10,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "workplace health and safety",
+      "practical AI",
+      "physical safety"
+    ]
   },
   {
     "id": "chat",
@@ -426,7 +616,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Interfaces inside ChatGPT and Claude.",
     "sourcePage": 10,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "embedded apps",
+      "ChatGPT",
+      "Claude",
+      "conversational interfaces"
+    ]
   },
   {
     "id": "prototype",
@@ -439,7 +635,12 @@
     "venue": "Tim Winton LT 213.104",
     "description": "Challenges beyond AI prototyping.",
     "sourcePage": 11,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "prototyping",
+      "implementation",
+      "production readiness"
+    ]
   },
   {
     "id": "knowledge",
@@ -452,7 +653,13 @@
     "venue": "Tim Winton LT 213.101",
     "description": "Converting tacit judgement into agent rules.",
     "sourcePage": 11,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "tacit knowledge",
+      "expert judgement",
+      "rules",
+      "knowledge engineering"
+    ]
   },
   {
     "id": "changeover",
@@ -465,7 +672,11 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 11,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "room change",
+      "logistics"
+    ]
   },
   {
     "id": "locknote",
@@ -478,7 +689,13 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 11,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "community",
+      "MLAI",
+      "networking",
+      "AI curiosity"
+    ]
   },
   {
     "id": "closing",
@@ -491,7 +708,12 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 11,
-    "optional": false
+    "optional": false,
+    "keywords": [
+      "awards",
+      "closing remarks",
+      "hackathon"
+    ]
   },
   {
     "id": "photo",
@@ -504,7 +726,11 @@
     "venue": "Tim Winton LT 213.104",
     "description": "",
     "sourcePage": 11,
-    "optional": true
+    "optional": true,
+    "keywords": [
+      "event photography",
+      "volunteers"
+    ]
   },
   {
     "id": "sundowner",
@@ -517,6 +743,10 @@
     "venue": "Balmoral Hotel, Victoria Park",
     "description": "",
     "sourcePage": 11,
-    "optional": true
+    "optional": true,
+    "keywords": [
+      "networking",
+      "social event"
+    ]
   }
 ]
