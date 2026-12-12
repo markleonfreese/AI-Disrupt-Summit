@@ -70,7 +70,8 @@
       "generated content",
       "quality",
       "evaluation"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#rafael-avigad"
   },
   {
     "id": "workshop",
@@ -80,7 +81,7 @@
     "track": "Workshop",
     "title": "A 2-Hour Speedrun of Yegge’s 8 Levels of Agentic Coding",
     "people": "Andy Spamer",
-    "venue": "Library Level 4, Rooms 1 & 2",
+    "venue": "Room 418, Library, Level 4",
     "description": "From code completion to a custom harness. Bring a laptop and AI subscription.",
     "sourcePage": 3,
     "optional": false,
@@ -90,7 +91,10 @@
       "custom harness",
       "developer workflows",
       "hands-on"
-    ]
+    ],
+    "sourceUrl": "https://perthai.org/summit-2026/agenda/",
+    "sourceNote": "Workshop room confirmed on official agenda 12 December 2026; earlier PDF p. 3 listed Rooms 1 & 2.",
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#andy-spamer"
   },
   {
     "id": "hack",
@@ -109,7 +113,8 @@
       "rapid prototyping",
       "teamwork",
       "social impact"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#mash-prime-and-tim-de-boer"
   },
   {
     "id": "sorcery",
@@ -129,7 +134,8 @@
       "hardware",
       "physical computing",
       "demo"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#jia-keatnuxsuo"
   },
   {
     "id": "wad",
@@ -148,7 +154,8 @@
       "rapid development",
       "WADSIH",
       "business impact"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#alex-jenkins"
   },
   {
     "id": "breaking",
@@ -167,7 +174,8 @@
       "adversarial testing",
       "prompt injection",
       "assurance"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#camilo-pestana"
   },
   {
     "id": "china",
@@ -187,7 +195,8 @@
       "robotics",
       "China",
       "technology ecosystem"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#jimmy-li"
   },
   {
     "id": "cloud",
@@ -207,7 +216,8 @@
       "resilience",
       "security",
       "architecture"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#michelle-sandford"
   },
   {
     "id": "copyright",
@@ -226,7 +236,8 @@
       "intellectual property",
       "Australian law",
       "AI governance"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#lydia-dawe"
   },
   {
     "id": "twins",
@@ -246,7 +257,8 @@
       "agents",
       "human-defined boundaries",
       "mining"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#vladimir-vorotilov"
   },
   {
     "id": "superpower",
@@ -266,7 +278,8 @@
       "Silicon Valley",
       "Shenzhen",
       "strategy"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#noal-atkinson"
   },
   {
     "id": "lunch",
@@ -304,7 +317,8 @@
       "root cause",
       "AWS AgentCore",
       "incident diagnosis"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#john-marshall"
   },
   {
     "id": "adoption",
@@ -322,7 +336,8 @@
       "change management",
       "AI adoption",
       "organisational transformation"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#charlotte-mawle"
   },
   {
     "id": "autonomy",
@@ -341,7 +356,8 @@
       "feedback loops",
       "limits",
       "agent oversight"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#richard-giles"
   },
   {
     "id": "cognitive",
@@ -359,7 +375,8 @@
       "cognitive outsourcing",
       "human judgement",
       "AI dependency"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#stephanie-stoll"
   },
   {
     "id": "hal",
@@ -379,7 +396,8 @@
       "controls",
       "governance",
       "risk"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#aidan-morgan"
   },
   {
     "id": "politics",
@@ -398,7 +416,8 @@
       "WA parliament",
       "fact-checking",
       "AI"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#jack-taylor"
   },
   {
     "id": "science",
@@ -417,7 +436,8 @@
       "co-scientist",
       "bioinformatics",
       "scientific research"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#kristina-gagalova"
   },
   {
     "id": "car",
@@ -436,7 +456,8 @@
       "authorisation",
       "unintended actions",
       "AI safety"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#jakub-suplicki"
   },
   {
     "id": "tea",
@@ -472,7 +493,8 @@
       "hackathon demos",
       "evaluation",
       "prototypes"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#mash-prime-and-tim-de-boer"
   },
   {
     "id": "arckit",
@@ -491,7 +513,8 @@
       "architecture harness",
       "open source",
       "build-or-buy"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#chris-mckelt"
   },
   {
     "id": "wellbeing",
@@ -510,7 +533,8 @@
       "knowledge workers",
       "confidence",
       "job security"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#angla-li"
   },
   {
     "id": "team",
@@ -530,7 +554,8 @@
       "solo business",
       "costs",
       "guardrails"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#luca-intini"
   },
   {
     "id": "consult",
@@ -549,7 +574,8 @@
       "small business",
       "AI productivity",
       "operating costs"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#will-webster"
   },
   {
     "id": "advisor",
@@ -567,7 +593,8 @@
       "cybersecurity",
       "AI advisory",
       "small business"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#josh-qwek"
   },
   {
     "id": "democracy",
@@ -585,7 +612,8 @@
       "BA-led prototyping",
       "non-technical creators",
       "software democratisation"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#marcus-holmes"
   },
   {
     "id": "safety",
@@ -603,7 +631,8 @@
       "workplace health and safety",
       "practical AI",
       "physical safety"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#bulat-almukhametov"
   },
   {
     "id": "chat",
@@ -622,7 +651,8 @@
       "ChatGPT",
       "Claude",
       "conversational interfaces"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#yifei-ren"
   },
   {
     "id": "prototype",
@@ -640,7 +670,8 @@
       "prototyping",
       "implementation",
       "production readiness"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#yina-liu"
   },
   {
     "id": "knowledge",
@@ -659,7 +690,8 @@
       "expert judgement",
       "rules",
       "knowledge engineering"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#bright-qi"
   },
   {
     "id": "changeover",
@@ -695,7 +727,8 @@
       "MLAI",
       "networking",
       "AI curiosity"
-    ]
+    ],
+    "speakerUrl": "https://perthai.org/summit-2026/speakers/#sam-donegan"
   },
   {
     "id": "closing",
