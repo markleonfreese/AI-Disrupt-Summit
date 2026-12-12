@@ -1,0 +1,14 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {inspectClashes,conflictsFor} from '../public/model.mjs';
+const rows=JSON.parse(fs.readFileSync(new URL('../public/schedule.json',import.meta.url)));const get=id=>rows.find(s=>s.id===id);
+test("parallel sessions overlap",()=>assert.ok((()=>inspectClashes([get("netops"),get("adoption")]).confirmed.length===1)()));
+test("five-minute partial overlap",()=>assert.ok((()=>conflictsFor(get("workshop"),[get("slop")]).confirmed[0].id==="slop")()));
+test("extended workshop conflicts with all intersecting talks",()=>assert.ok((()=>conflictsFor(get("workshop"),["slop","breaking","cloud","twins","lunch"].map(get)).confirmed.length===4)()));
+test("back-to-back sessions do not overlap",()=>assert.ok((()=>inspectClashes([get("workshop"),get("lunch")]).confirmed.length===0)()));
+test("unknown end is possible rather than definite",()=>assert.ok((()=>{const x=inspectClashes([get("photo"),get("sundowner")]);return x.confirmed.length===0&&x.possible.length===1})()));
+test("unknown end after finished session is not a clash",()=>assert.ok((()=>inspectClashes([get("closing"),get("sundowner")]).possible.length===0)()));
+test("switch off suppresses both categories",()=>assert.ok((()=>{const x=inspectClashes([get("netops"),get("adoption"),get("photo"),get("sundowner")],false);return x.confirmed.length===0&&x.possible.length===0&&conflictsFor(get("workshop"),[get("slop")],false).confirmed.length===0})()));
+test("no self-clash or duplicates",()=>assert.ok((()=>inspectClashes([get("workshop"),get("workshop")]).confirmed.length===0&&conflictsFor(get("workshop"),[get("workshop")]).confirmed.length===0)()));
+test("different days do not overlap",()=>assert.ok((()=>inspectClashes([get("netops"),{...get("adoption"),date:"2026-12-13"}]).confirmed.length===0)()));
+test("removing one planned session resolves pair",()=>assert.ok((()=>inspectClashes([get("netops")]).confirmed.length===0)()));
+test("full hackathon overlaps midday talks",()=>assert.ok((()=>conflictsFor(get("hack"),[get("lunch"),get("netops"),get("judging")]).confirmed.length===2)()));
+test("only candidate-related conflicts appear",()=>assert.ok((()=>conflictsFor(get("workshop"),[get("netops"),get("adoption")]).confirmed.length===0)()));

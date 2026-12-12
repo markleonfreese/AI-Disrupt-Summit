@@ -7,3 +7,6 @@ Run locally: `python3 -m http.server 8080 --directory public`. Deploy to Cloudfl
 
 ## Bring your own AI
 Copy the agenda prompt, paste into an AI assistant of your choice, answer clarifying questions if needed, then paste or import raw JSON or a Markdown fenced JSON block. Preview and apply with add/replace plan. No notes, check-ins or private preferences are sent in the prompt. Keywords are editorial summaries, separate from event facts. Run logic tests with `node --test tests/*.test.mjs`.
+
+## Optional clash detection
+Identify clashes is on by default and remembered on this device. It checks advertised AWST intervals, warns before adding overlaps, labels confirmed and possible overlaps (unknown end) on session cards, and summarises plan clashes. Back-to-back sessions are not overlaps. Users can keep alternatives or turn detection off. Import previews follow the same setting.
