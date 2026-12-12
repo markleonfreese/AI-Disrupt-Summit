@@ -1,0 +1,4 @@
+export function perth(date=new Date()){const a=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Perth',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date).map(x=>[x.type,x.value]));return {date:a.year+'-'+a.month+'-'+a.day,time:a.hour+':'+a.minute}}
+export function relation(s,n=perth()){if(s.date<n.date)return 'past';if(s.date>n.date||s.start>n.time)return 'future';if(!s.end)return 'untimed';return n.time<s.end?'live':'past'}
+export function overlap(a,b){if(a.date!==b.date)return false;if(!a.end||!b.end){if(a.end&&a.end<=b.start||b.end&&b.end<=a.start)return false;return null}return a.start<b.end&&b.start<a.end}
+export function clashes(items){return items.flatMap((a,i)=>items.slice(i+1).filter(b=>overlap(a,b)===true).map(b=>[a,b]))}

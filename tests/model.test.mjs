@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {overlap,relation,perth,clashes} from '../public/model.mjs';
+const rows=JSON.parse(fs.readFileSync(new URL('../public/schedule.json',import.meta.url)));const get=id=>rows.find(x=>x.id===id);
+test('parallel and partial workshop clashes',()=>{assert(overlap(get('workshop'),get('slop')));assert(overlap(get('workshop'),get('cloud')));assert(!overlap(get('workshop'),get('lunch')));assert(overlap(get('netops'),get('adoption')))});
+test('unknown end remains unknown',()=>{assert.equal(relation(get('sundowner'),{date:'2026-12-12',time:'17:20'}),'untimed');assert.equal(overlap(get('sundowner'),get('photo')),null)});
+test('AWST and session boundaries',()=>{assert.deepEqual(perth(new Date('2026-12-12T02:00:00Z')),{date:'2026-12-12',time:'10:00'});assert.equal(relation(get('workshop'),{date:'2026-12-12',time:'10:00'}),'live');assert.equal(relation(get('workshop'),{date:'2026-12-12',time:'12:00'}),'past')});
+test('source records unique and valid',()=>{assert.equal(rows.length,40);assert.equal(new Set(rows.map(x=>x.id)).size,rows.length);assert(rows.every(x=>x.sourcePage&&(!x.end||x.start<x.end)));assert.equal(clashes([get('workshop'),get('lunch')]).length,0)});
