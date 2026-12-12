@@ -20,3 +20,10 @@ export function conflictsFor(session,selected,enabled=true){
  const others=pairs=>pairs.filter(([a])=>a.id===session.id).map(([,b])=>b);
  return {confirmed:others(confirmed),possible:others(possible)};
 }
+
+export function topPicks(sessions,recs,now,limit=3){
+ const remaining=sessions.filter(s=>relation(s,now)!=='past');
+ const archive=remaining.length===0;
+ const ranked=(archive?sessions:remaining).filter(s=>Number.isInteger(recs[s.id]?.score)&&recs[s.id].score>=4&&recs[s.id].score<=5).sort((a,b)=>recs[b.id].score-recs[a.id].score||(a.date+'T'+a.start).localeCompare(b.date+'T'+b.start));
+ return {items:ranked.slice(0,limit),total:ranked.length,archive};
+}

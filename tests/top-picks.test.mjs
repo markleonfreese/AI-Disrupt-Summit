@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {topPicks} from '../public/model.mjs';
+const rows=JSON.parse(fs.readFileSync(new URL('../public/schedule.json',import.meta.url)));const recs={"workshop":{"score":5},"netops":{"score":4},"adoption":{"score":3},"arckit":{"score":5},"team":{"score":5},"chat":{"score":4}};const now={"date":"2026-12-12","time":"13:35"};
+test("rank by relevance then time and exclude elapsed sessions",()=>assert.ok((()=>topPicks(rows,recs,now).items.map(x=>x.id).join()==="arckit,team,chat")()));
+test("include active session",()=>assert.ok((()=>topPicks(rows,recs,{date:"2026-12-12",time:"10:30"}).items[0].id==="workshop")()));
+test("archive restores past picks",()=>assert.ok((()=>{const r=topPicks(rows,recs,{date:"2026-12-13",time:"00:00"});return r.archive&&r.items[0].id==="workshop"})()));
+test("no invented recommendations",()=>assert.ok((()=>topPicks(rows,{},now).items.length===0)()));
+test("exclude low scores",()=>assert.ok((()=>topPicks(rows,{chat:{score:3}},now).items.length===0)()));
+test("limit and total",()=>assert.ok((()=>{const r=topPicks(rows,recs,now,1);return r.items.length===1&&r.total===3})()));
+test("no past fallback during event",()=>assert.ok((()=>!topPicks(rows,{workshop:{score:5}},now).items.length)()));
+test("exclude malformed scores",()=>assert.ok((()=>topPicks(rows,{team:{score:6},chat:{score:"5"}},now).items.length===0)()));

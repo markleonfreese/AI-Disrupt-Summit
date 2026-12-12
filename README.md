@@ -10,3 +10,6 @@ Copy the agenda prompt, paste into an AI assistant of your choice, answer clarif
 
 ## Optional clash detection
 Identify clashes is on by default and remembered on this device. It checks advertised AWST intervals, warns before adding overlaps, labels confirmed and possible overlaps (unknown end) on session cards, and summarises plan clashes. Back-to-back sessions are not overlaps. Users can keep alternatives or turn detection off. Import previews follow the same setting.
+
+## Personal relevance and top picks
+Every imported score is shown out of five; 5/5 is Must see. Top picks show up to three highest-scored remaining sessions (4/5 or above), with an archive view after the event and a link to all scored sessions. See [framework extraction brief](docs/FRAMEWORK.md) for the proposed event-neutral reusable template and portable HTML build.
