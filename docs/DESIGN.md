@@ -29,3 +29,7 @@ Official logo reference: https://perthai.org/perth-ai-badge.webp . Speaker image
 
 ## Extensions and validation
 Keep planner, personal relevance, clash indicators, import, notes and check-ins as local interactive extensions. Workshop room confirmed as Room 418, Library, Level 4; start/end and all 40 stable IDs unchanged. Earlier PDF is still the source for the remaining programme records. Continuation markers and chair/theme metadata remain future visual refinements; avoid introducing duplicate attendable sessions. Original screenshots are the acceptance reference; verify 320/390px layout, screen reader semantics, import and state preservation before release. No live browser acceptance or deployment yet.
+
+
+## Fidelity correction after v6
+Owner rejected v6 as unlike the official site. Default to full source-order programme, place all extra controls in one collapsed companion drawer, preserve shared breaks and keynote cards, group workshop by source display slot while preserving actual start, match source track order, add theme/chair blocks and non-attendable continuation markers. Restore ticket link. Use source geometry from Firecrawl raw HTML capture 01a269bb-de28-773d-8e7e-16868cdb597e and owner mobile screenshots; source CSS base has older colours, so visible screenshot/branding tokens take precedence. Text-only organiser mark is a deliberate substitute pending image permission; no claim of exact asset fidelity. Candidate requires visual acceptance before release.
